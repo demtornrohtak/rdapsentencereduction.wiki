@@ -2,7 +2,9 @@ Is there help for addicts and alcoholics dealing with the criminal justice syste
  While a restrictive environment may keep alcohol and other drugs out of the hands of offenders, without long-term treatment and support offenders are highly likely to return to use upon their release.  This is because they lack the tools for solid, long-term recovery.  And so, without treatment and a solid support system in place, they are left to figure out things on their own, including how to properly manage anxiety, fear, stress, sadness, depression and other uncomfortable or painful emotions which, in the past, were temporarily drowned in one’s addiction.
 
 •	<a href="https://rdapsentencereduction.com">federal sentence reduction programs</a>
+
 •	<a href="https://rdapsentencereduction.com">federal sentence reduction</a>
+
 •	<a href="https://rdapsentencereduction.com">rdap sentence reduction</a>
 
 ![](https://qph.fs.quoracdn.net/main-qimg-4eaa98136ff262887ebbf823b3e5b126)
